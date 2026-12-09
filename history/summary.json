@@ -213,23 +213,23 @@
     "url": "https://lab.dch.de:8080",
     "icon": "https://icons.duckduckgo.com/ip3/lab.dch.de.ico",
     "slug": "dchlab",
-    "status": "down",
+    "status": "up",
     "uptime": "97.03%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.82%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.97%",
     "time": 629,
-    "timeDay": 752,
+    "timeDay": 649,
     "timeWeek": 546,
     "timeMonth": 564,
-    "timeYear": 605,
+    "timeYear": 604,
     "dailyMinutesDown": {
       "2026-01-28": 62,
       "2026-01-27": 12,
       "2026-03-09": 21,
       "2026-04-14": 53,
-      "2026-12-09": 0
+      "2026-12-09": 3
     }
   },
   {
